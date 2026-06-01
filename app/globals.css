@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-y: scroll;
+  }
+  body {
+    @apply bg-white text-premium-black antialiased;
+  }
+}
+
+/* Forzar remoción de cualquier sombra nativa del navegador en inputs */
+input, textarea, button, select {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply border-premium-black;
+}
